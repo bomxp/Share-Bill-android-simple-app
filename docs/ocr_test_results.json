@@ -1,0 +1,452 @@
+[
+  {
+    "img_id": "mcocr_public_145013alybg.jpg",
+    "items_count": 0,
+    "detected_total": 211500,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 384,
+    "raw_text_length": 652
+  },
+  {
+    "img_id": "mcocr_public_145013bldqx.jpg",
+    "items_count": 6,
+    "detected_total": 49500,
+    "detected_tax": 49500,
+    "confidence": 0.0,
+    "elapsed_ms": 231,
+    "raw_text_length": 634
+  },
+  {
+    "img_id": "mcocr_public_145013bomoz.jpg",
+    "items_count": 11,
+    "detected_total": 149585,
+    "detected_tax": 56500,
+    "confidence": 0.0,
+    "elapsed_ms": 306,
+    "raw_text_length": 1034
+  },
+  {
+    "img_id": "mcocr_public_145013bykuv.jpg",
+    "items_count": 1,
+    "detected_total": 18006230,
+    "detected_tax": null,
+    "confidence": 0.00017780066,
+    "elapsed_ms": 146,
+    "raw_text_length": 340
+  },
+  {
+    "img_id": "mcocr_public_145013cdjax.jpg",
+    "items_count": 29,
+    "detected_total": 185100,
+    "detected_tax": 17200,
+    "confidence": 0.0,
+    "elapsed_ms": 373,
+    "raw_text_length": 1454
+  },
+  {
+    "img_id": "mcocr_public_145013cixex.jpg",
+    "items_count": 0,
+    "detected_total": 475000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 259,
+    "raw_text_length": 836
+  },
+  {
+    "img_id": "mcocr_public_145013cllbf.jpg",
+    "items_count": 4,
+    "detected_total": 253000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 270,
+    "raw_text_length": 901
+  },
+  {
+    "img_id": "mcocr_public_145013clltn.jpg",
+    "items_count": 2,
+    "detected_total": 72000,
+    "detected_tax": 72000,
+    "confidence": 0.0,
+    "elapsed_ms": 142,
+    "raw_text_length": 703
+  },
+  {
+    "img_id": "mcocr_public_145013crsoa.jpg",
+    "items_count": 0,
+    "detected_total": 43000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 106,
+    "raw_text_length": 373
+  },
+  {
+    "img_id": "mcocr_public_145013djwis.jpg",
+    "items_count": 0,
+    "detected_total": 3500,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 83,
+    "raw_text_length": 423
+  },
+  {
+    "img_id": "mcocr_public_145013eknsk.jpg",
+    "items_count": 9,
+    "detected_total": 36490,
+    "detected_tax": 309129418,
+    "confidence": 0.0,
+    "elapsed_ms": 167,
+    "raw_text_length": 857
+  },
+  {
+    "img_id": "mcocr_public_145013ezyfw.jpg",
+    "items_count": 12,
+    "detected_total": 145880,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 185,
+    "raw_text_length": 876
+  },
+  {
+    "img_id": "mcocr_public_145013famty.jpg",
+    "items_count": 0,
+    "detected_total": 64000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 94,
+    "raw_text_length": 497
+  },
+  {
+    "img_id": "mcocr_public_145013fonbk.jpg",
+    "items_count": 1,
+    "detected_total": 25000,
+    "detected_tax": null,
+    "confidence": 0.0004400015,
+    "elapsed_ms": 72,
+    "raw_text_length": 272
+  },
+  {
+    "img_id": "mcocr_public_145013geoih.jpg",
+    "items_count": 0,
+    "detected_total": 55000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 67,
+    "raw_text_length": 379
+  },
+  {
+    "img_id": "mcocr_public_145013giwqv.jpg",
+    "items_count": 4,
+    "detected_total": null,
+    "detected_tax": null,
+    "confidence": 0.5,
+    "elapsed_ms": 127,
+    "raw_text_length": 243
+  },
+  {
+    "img_id": "mcocr_public_145013hfchp.jpg",
+    "items_count": 3,
+    "detected_total": 32500,
+    "detected_tax": 78775,
+    "confidence": 0.0,
+    "elapsed_ms": 101,
+    "raw_text_length": 579
+  },
+  {
+    "img_id": "mcocr_public_145013hfxkr.jpg",
+    "items_count": 0,
+    "detected_total": 311016,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 141,
+    "raw_text_length": 785
+  },
+  {
+    "img_id": "mcocr_public_145013iulwh.jpg",
+    "items_count": 7,
+    "detected_total": 188350,
+    "detected_tax": null,
+    "confidence": 0.94834083,
+    "elapsed_ms": 145,
+    "raw_text_length": 569
+  },
+  {
+    "img_id": "mcocr_public_145013iurdz.jpg",
+    "items_count": 0,
+    "detected_total": 65000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 143,
+    "raw_text_length": 570
+  },
+  {
+    "img_id": "mcocr_public_145013iyqnr.jpg",
+    "items_count": 12,
+    "detected_total": 620000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 159,
+    "raw_text_length": 520
+  },
+  {
+    "img_id": "mcocr_public_145013jzyzz.jpg",
+    "items_count": 16,
+    "detected_total": 27291,
+    "detected_tax": 309129418,
+    "confidence": 0.0,
+    "elapsed_ms": 203,
+    "raw_text_length": 981
+  },
+  {
+    "img_id": "mcocr_public_145013kwwha.jpg",
+    "items_count": 2,
+    "detected_total": 6000,
+    "detected_tax": 6000,
+    "confidence": 0.0,
+    "elapsed_ms": 140,
+    "raw_text_length": 434
+  },
+  {
+    "img_id": "mcocr_public_145013lbslf.jpg",
+    "items_count": 0,
+    "detected_total": 103000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 177,
+    "raw_text_length": 533
+  },
+  {
+    "img_id": "mcocr_public_145013lplfx.jpg",
+    "items_count": 1,
+    "detected_total": 112000,
+    "detected_tax": null,
+    "confidence": 0.3035714,
+    "elapsed_ms": 176,
+    "raw_text_length": 661
+  },
+  {
+    "img_id": "mcocr_public_145013mylmw.jpg",
+    "items_count": 0,
+    "detected_total": 34000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 132,
+    "raw_text_length": 309
+  },
+  {
+    "img_id": "mcocr_public_145013mzyyu.jpg",
+    "items_count": 7,
+    "detected_total": 25200,
+    "detected_tax": 309129418,
+    "confidence": 0.0,
+    "elapsed_ms": 195,
+    "raw_text_length": 846
+  },
+  {
+    "img_id": "mcocr_public_145013nvoah.jpg",
+    "items_count": 0,
+    "detected_total": 335500,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 159,
+    "raw_text_length": 681
+  },
+  {
+    "img_id": "mcocr_public_145013pkqci.jpg",
+    "items_count": 1,
+    "detected_total": 136000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 143,
+    "raw_text_length": 475
+  },
+  {
+    "img_id": "mcocr_public_145013rpxpi.jpg",
+    "items_count": 2,
+    "detected_total": 60000,
+    "detected_tax": null,
+    "confidence": 0.04796666,
+    "elapsed_ms": 194,
+    "raw_text_length": 473
+  },
+  {
+    "img_id": "mcocr_public_145013sagoy.jpg",
+    "items_count": 0,
+    "detected_total": 88000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 148,
+    "raw_text_length": 472
+  },
+  {
+    "img_id": "mcocr_public_145013tffpu.jpg",
+    "items_count": 0,
+    "detected_total": 157000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 136,
+    "raw_text_length": 420
+  },
+  {
+    "img_id": "mcocr_public_145013tnlbk.jpg",
+    "items_count": 5,
+    "detected_total": 4600,
+    "detected_tax": 32078,
+    "confidence": 0.0,
+    "elapsed_ms": 199,
+    "raw_text_length": 753
+  },
+  {
+    "img_id": "mcocr_public_145013udktj.jpg",
+    "items_count": 0,
+    "detected_total": 410006,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 182,
+    "raw_text_length": 710
+  },
+  {
+    "img_id": "mcocr_public_145013vcpta.jpg",
+    "items_count": 3,
+    "detected_total": null,
+    "detected_tax": null,
+    "confidence": 0.5,
+    "elapsed_ms": 194,
+    "raw_text_length": 402
+  },
+  {
+    "img_id": "mcocr_public_145013wjlkq.jpg",
+    "items_count": 0,
+    "detected_total": 100000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 125,
+    "raw_text_length": 308
+  },
+  {
+    "img_id": "mcocr_public_145013yqmqe.jpg",
+    "items_count": 4,
+    "detected_total": 16500,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 84,
+    "raw_text_length": 277
+  },
+  {
+    "img_id": "mcocr_public_145013zftfo.jpg",
+    "items_count": 1,
+    "detected_total": 321016,
+    "detected_tax": null,
+    "confidence": 0.4610923,
+    "elapsed_ms": 175,
+    "raw_text_length": 658
+  },
+  {
+    "img_id": "mcocr_public_145014ansoe.jpg",
+    "items_count": 0,
+    "detected_total": 98000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 206,
+    "raw_text_length": 562
+  },
+  {
+    "img_id": "mcocr_public_145014cmdbw.jpg",
+    "items_count": 1,
+    "detected_total": 121000,
+    "detected_tax": null,
+    "confidence": 0.09257853,
+    "elapsed_ms": 191,
+    "raw_text_length": 480
+  },
+  {
+    "img_id": "mcocr_public_145014enjwd.jpg",
+    "items_count": 0,
+    "detected_total": null,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 184,
+    "raw_text_length": 400
+  },
+  {
+    "img_id": "mcocr_public_145014evnmr.jpg",
+    "items_count": 3,
+    "detected_total": 83999,
+    "detected_tax": 100956381,
+    "confidence": 0.5679115,
+    "elapsed_ms": 169,
+    "raw_text_length": 709
+  },
+  {
+    "img_id": "mcocr_public_145014fvnus.jpg",
+    "items_count": 2,
+    "detected_total": 25000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 119,
+    "raw_text_length": 740
+  },
+  {
+    "img_id": "mcocr_public_145014kyxew.jpg",
+    "items_count": 0,
+    "detected_total": 171000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 98,
+    "raw_text_length": 522
+  },
+  {
+    "img_id": "mcocr_public_145014lmarv.jpg",
+    "items_count": 1,
+    "detected_total": 137000,
+    "detected_tax": null,
+    "confidence": 0.2189781,
+    "elapsed_ms": 84,
+    "raw_text_length": 529
+  },
+  {
+    "img_id": "mcocr_public_145014nwfmm.jpg",
+    "items_count": 2,
+    "detected_total": 264500,
+    "detected_tax": null,
+    "confidence": 0.61795086,
+    "elapsed_ms": 119,
+    "raw_text_length": 639
+  },
+  {
+    "img_id": "mcocr_public_145014orisb.jpg",
+    "items_count": 0,
+    "detected_total": 161500,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 131,
+    "raw_text_length": 717
+  },
+  {
+    "img_id": "mcocr_public_145014vtqgy.jpg",
+    "items_count": 2,
+    "detected_total": 100000,
+    "detected_tax": null,
+    "confidence": 0.02065003,
+    "elapsed_ms": 56,
+    "raw_text_length": 259
+  },
+  {
+    "img_id": "mcocr_public_145014xdtdp.jpg",
+    "items_count": 7,
+    "detected_total": 49000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 85,
+    "raw_text_length": 400
+  },
+  {
+    "img_id": "mcocr_public_145014zzzej.jpg",
+    "items_count": 0,
+    "detected_total": 32000,
+    "detected_tax": null,
+    "confidence": 0.0,
+    "elapsed_ms": 63,
+    "raw_text_length": 333
+  }
+]
